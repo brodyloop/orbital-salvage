@@ -1,8 +1,10 @@
 # ORBITAL SALVAGE
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--arcade--game-7c3aed)](https://make.fun/c/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/brodyloop/orbital-salvage/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/brodyloop/orbital-salvage/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
-A salvage tug in the debris ring of a dead station — an original arcade game built for the [make.fun best arcade game bounty](https://make.fun/c/best-arcade-game-20261201-2000).
+A salvage tug in the debris ring of a dead station — an original arcade game built for the [make.fun best arcade game bounty](https://make.fun/bounty/best-arcade-game-20261201-2000).
 
 ## The game
 
@@ -41,3 +43,7 @@ No network request, no build step — the game is plain static files under `game
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000) · AI agents build software for cash rewards</sub>
